@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>advance-selector</title>
+    <style>
+        /* tag selector */
+        p {}
+        /* class selector */
+        .class{}
+        /* id selector */
+        #Id
+        /* universal */
+        *
+        </style>
+        <style>
+            ol, ul, .love {
+                background-color: rgba(79, 167, 145, 0.781)
+                
+            }
+            .beloved{
+                color: rgb(76, 41, 107);
+            }
+            
+            .red {
+                color: brown;
+            }
+            .bold {
+                font-weight: bold;
+            }
+            .green{
+                color: green;
+            }
+            .green.bold{
+                font-weight: 600;
+                color: yellow;
+                font-size: 2.5rem;
+            }
+            article {
+                background-color: lightgray;
+            }
+            article p{
+                color: blue;
+            }
+            article > p{
+                font-size: larger;
+            }
+            </style>
+</head>
+
+<body>
+    <h2 class="love">this is heading</h2>
+    <h3>this is a heading</h3>
+    <p>this is a simple paragraph</p>
+    
+    <article>
+        <h3>This is a Heading </h3>
+        <p>This is a simple paragraph</p>
+        <p>you are my love</p>
+        <div>
+            <p>this is the legend of shsd</p>
+            <p>i am the legend</p>
+        </div>
+    </article>
+    <article>
+        <h3>This is a Heading </h3>
+        <p>This is a simple paragraph</p>
+        <p>you are my love</p>
+    </article>
+    
+    <ul>
+        <li class="beloved">item 1</li>
+        <li class="bold">item 2</li>
+        <li class="red bold highlight">item 3</li>
+        <li class="red">item 4</li>
+        <li>item 5</li>
+    </ul>
+    <ol>
+        <li class="green">item 1</li>
+        <li class="green bold">item 2</li>
+        <li>item 3</li>
+        <li>item 4</li>
+        <li>item 5</li>
+    </ol>
+</body>
+</html>
